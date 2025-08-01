@@ -1,0 +1,9 @@
+#green {
+    width: 100%;
+    height: 718px;
+    background-image: url('./image/mus.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+}
